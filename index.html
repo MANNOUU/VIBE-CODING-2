@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Une sélection d'objets essentiels, pensée pour ralentir le quotidien." />
+    <title>Atelier Noma — Objets essentiels</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="page-shell">
+      <header class="site-header reveal">
+        <a class="brand" href="#top" aria-label="Atelier Noma, accueil">
+          <span class="brand-mark">N</span>
+          <span>atelier noma</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="#selection">La sélection</a>
+          <a href="#histoire">Notre approche</a>
+        </nav>
+
+        <button class="theme-toggle" type="button" aria-label="Activer le thème sombre" aria-pressed="false">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 15.1A8.5 8.5 0 0 1 8.9 3.6 8.52 8.52 0 1 0 20.4 15.1Z"/></svg>
+          <span class="toggle-label">Mode sombre</span>
+        </button>
+      </header>
+
+      <main id="top">
+        <section class="hero reveal" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Collection 04 · 2024</p>
+            <h1 id="hero-title">Des objets qui<br /><em>restent.</em></h1>
+            <p class="hero-intro">Une sélection réduite de pièces bien pensées, dessinées pour accompagner les petits rituels du quotidien.</p>
+            <a class="text-link" href="#selection">Découvrir la sélection <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-orbit" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="hero-sun"></div>
+            <span class="hero-caption">FORMES · MATIÈRES · USAGES</span>
+          </div>
+        </section>
+
+        <section class="collection-section" id="selection" aria-labelledby="collection-title">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">À garder près de soi</p>
+              <h2 id="collection-title">La sélection du moment</h2>
+            </div>
+            <p class="section-note">03 pièces / 01 intention</p>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card card-lilac reveal" style="--delay: 80ms">
+              <div class="card-topline"><span>01 / 03</span><span class="product-tag">Nouveau</span></div>
+              <div class="product-art art-chair" aria-label="Illustration d'un fauteuil couleur lilas" role="img">
+                <div class="art-shadow"></div>
+                <div class="chair-back"></div><div class="chair-seat"></div><div class="chair-arm left"></div><div class="chair-arm right"></div><div class="chair-leg left"></div><div class="chair-leg right"></div>
+              </div>
+              <div class="card-info">
+                <div><h3>Luna Chair</h3><p>Fauteuil · Bouclé lilas</p></div>
+                <strong>890 €</strong>
+              </div>
+              <button class="add-button" type="button" data-product="Luna Chair"><span>Ajouter au panier</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+            </article>
+
+            <article class="product-card card-coral reveal" style="--delay: 180ms">
+              <div class="card-topline"><span>02 / 03</span><span class="product-tag">Bestseller</span></div>
+              <div class="product-art art-lamp" aria-label="Illustration d'une lampe couleur corail" role="img">
+                <div class="art-shadow"></div>
+                <div class="lamp-glow"></div><div class="lamp-shade"></div><div class="lamp-stem"></div><div class="lamp-base"></div>
+              </div>
+              <div class="card-info">
+                <div><h3>Aero Lamp</h3><p>Lampe de table · Corail</p></div>
+                <strong>240 €</strong>
+              </div>
+              <button class="add-button" type="button" data-product="Aero Lamp"><span>Ajouter au panier</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+            </article>
+
+            <article class="product-card card-sage reveal" style="--delay: 280ms">
+              <div class="card-topline"><span>03 / 03</span><span class="product-tag">Édition limitée</span></div>
+              <div class="product-art art-vase" aria-label="Illustration d'un vase vert sauge" role="img">
+                <div class="art-shadow"></div>
+                <div class="vase-neck"></div><div class="vase-body"></div><div class="vase-highlight"></div>
+              </div>
+              <div class="card-info">
+                <div><h3>Forma Vase</h3><p>Grès émaillé · Sauge</p></div>
+                <strong>120 €</strong>
+              </div>
+              <button class="add-button" type="button" data-product="Forma Vase"><span>Ajouter au panier</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+            </article>
+          </div>
+        </section>
+
+        <section class="approach reveal" id="histoire" aria-labelledby="approach-title">
+          <div class="approach-number">04</div>
+          <div>
+            <p class="eyebrow">Notre approche</p>
+            <h2 id="approach-title">Moins, mais mieux.</h2>
+          </div>
+          <p>Nous croyons aux pièces qui trouvent leur place naturellement. Des matières sensibles, des formes calmes et un usage qui dure.</p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>© 2024 Atelier Noma</span>
+        <span>Objets choisis avec attention.</span>
+        <a href="#top">Retour en haut ↑</a>
+      </footer>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
